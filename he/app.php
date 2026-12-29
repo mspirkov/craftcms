@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} עבודות',
     '{total} updates available!' => '{total} עדכונים זמינים!',
+    'Affects {versions}' => 'גרסאות מושפעות: {versions}',
+    'Copy the password reset URL' => 'העתק את URL איפוס הסיסמה',
+    'Moderate' => 'בינונית',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'הפעל את `php craft oauth/generate-keys`, או הגדר את משתני הסביבה `CRAFT_OAUTH_PRIVATE_KEY` ו־`CRAFT_OAUTH_PUBLIC_KEY` למפתחות בקידוד PEM או לנתיבים של קובצי מפתחות.',
     'Try running `composer install` from your terminal to resolve.' => 'נסה להפעיל `composer install` מהמסוף שלך כדי לפתור את הבעיה.',
+    'Validation errors for site: “{siteName}”' => 'תיקוף שגיאות לאתר: “{siteName}”',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, plural, =1{תיקון אבטחה אחד} =2{שני תיקוני אבטחה} other{{num, number} תיקוני אבטחה}} בגרסה {version}',
 ];

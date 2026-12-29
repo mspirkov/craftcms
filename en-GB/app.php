@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} jobs',
     '{total} updates available!' => '{total} updates available!',
+    'Affects {versions}' => 'Affects {versions}',
+    'Copy the password reset URL' => 'Copy the password reset URL',
+    'Moderate' => 'Moderate',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.',
     'Try running `composer install` from your terminal to resolve.' => 'Try running `composer install` from your terminal to resolve.',
+    'Validation errors for site: “{siteName}”' => 'Validation errors for site: “{siteName}”',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}',
 ];

@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} iş',
     '{total} updates available!' => '{total} güncelleme mevcut!',
+    'Affects {versions}' => 'Etkilenen sürümler: {versions}',
+    'Copy the password reset URL' => 'Şifre sıfırlama URL’sini kopyala',
+    'Moderate' => 'Orta',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => '`php craft oauth/generate-keys` komutunu çalıştırın veya `CRAFT_OAUTH_PRIVATE_KEY` ve `CRAFT_OAUTH_PUBLIC_KEY` ortam değişkenlerini PEM kodlu anahtarlara ya da anahtar dosya yollarına ayarlayın.',
     'Try running `composer install` from your terminal to resolve.' => 'Çözmek için terminalinizden `composer install` çalıştırmayı deneyin.',
+    'Validation errors for site: “{siteName}”' => 'Site için doğrulama hataları: “{siteName}”',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{version} sürümünde {num, number} {num, plural, =1{güvenlik düzeltmesi} other{güvenlik düzeltmesi}}',
 ];

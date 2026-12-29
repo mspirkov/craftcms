@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} jobber',
     '{total} updates available!' => '{total} oppdateringer tilgjengelig!',
+    'Affects {versions}' => 'Påvirker {versions}',
+    'Copy the password reset URL' => 'Kopier URL-en for tilbakestilling av passord',
+    'Moderate' => 'Moderat',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'Kjør `php craft oauth/generate-keys`, eller sett miljøvariablene `CRAFT_OAUTH_PRIVATE_KEY` og `CRAFT_OAUTH_PUBLIC_KEY` til PEM-kodede nøkler eller stier til nøkkelfiler.',
     'Try running `composer install` from your terminal to resolve.' => 'Prøv å kjøre `composer install` fra terminalen din for å løse problemet.',
+    'Validation errors for site: “{siteName}”' => 'Valideringsfeil for nettstedet: «{siteName}»',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, number} {num, plural, =1{sikkerhetsrettelse} other{sikkerhetsrettelser}} i {version}',
 ];

@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} งาน',
     '{total} updates available!' => 'มี {total} อัปเดตที่พร้อมใช้งาน!',
+    'Affects {versions}' => 'เวอร์ชันที่ได้รับผลกระทบ: {versions}',
+    'Copy the password reset URL' => 'คัดลอก URL รีเซ็ตรหัสผ่าน',
+    'Moderate' => 'ปานกลาง',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'เรียกใช้ `php craft oauth/generate-keys` หรือตั้งค่าตัวแปรสภาพแวดล้อม `CRAFT_OAUTH_PRIVATE_KEY` และ `CRAFT_OAUTH_PUBLIC_KEY` เป็นคีย์ที่เข้ารหัสแบบ PEM หรือพาธของไฟล์คีย์',
     'Try running `composer install` from your terminal to resolve.' => 'ลองเรียกใช้ `composer install` จากเทอร์มินัลของคุณเพื่อแก้ไข',
+    'Validation errors for site: “{siteName}”' => 'เกิดข้อผิดพลาดในการตรวจสอบยืนยันสำหรับเว็บไซต์: “{siteName}”',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, plural, =1{การแก้ไขด้านความปลอดภัย} other{การแก้ไขด้านความปลอดภัย}} {num, number} รายการใน {version}',
 ];

@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} taken',
     '{total} updates available!' => '{total} updates beschikbaar!',
+    'Affects {versions}' => 'Betreft {versions}',
+    'Copy the password reset URL' => 'De URL voor het herstellen van het wachtwoord kopiëren',
+    'Moderate' => 'Gemiddeld',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'Voer `php craft oauth/generate-keys` uit, of stel de omgevingsvariabelen `CRAFT_OAUTH_PRIVATE_KEY` en `CRAFT_OAUTH_PUBLIC_KEY` in op PEM-gecodeerde sleutels of paden naar sleutelbestanden.',
     'Try running `composer install` from your terminal to resolve.' => 'Probeer `composer install` vanaf uw terminal uit te voeren om dit op te lossen.',
+    'Validation errors for site: “{siteName}”' => 'Validatiefouten voor site: “{siteName}”',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, number} {num, plural, =1{beveiligingsoplossing} other{beveiligingsoplossingen}} in {version}',
 ];

@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total}件のジョブ',
     '{total} updates available!' => 'アップデート{total}件があります！',
+    'Affects {versions}' => '影響を受けるバージョン：{versions}',
+    'Copy the password reset URL' => 'パスワードリセット URL をコピー',
+    'Moderate' => '中',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => '`php craft oauth/generate-keys` を実行するか、環境変数 `CRAFT_OAUTH_PRIVATE_KEY` と `CRAFT_OAUTH_PUBLIC_KEY` に PEM エンコードされた鍵または鍵ファイルのパスを設定してください。',
     'Try running `composer install` from your terminal to resolve.' => '解決のために端末から `composer install` を実行してみてください。',
+    'Validation errors for site: “{siteName}”' => 'サイトの検証エラー: 「{siteName}」',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{version} の{num, plural, =1{セキュリティ修正} other{セキュリティ修正}} {num, number} 件',
 ];

@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} заданий',
     '{total} updates available!' => 'Доступно {total} обновлений!',
+    'Affects {versions}' => 'Затронутые версии: {versions}',
+    'Copy the password reset URL' => 'Скопировать URL сброса пароля',
+    'Moderate' => 'Умеренный',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'Выполните команду `php craft oauth/generate-keys` или задайте в переменных среды `CRAFT_OAUTH_PRIVATE_KEY` и `CRAFT_OAUTH_PUBLIC_KEY` ключи в кодировке PEM или пути к файлам ключей.',
     'Try running `composer install` from your terminal to resolve.' => 'Чтобы решить проблему, попробуйте выполнить команду `composer install` с терминала.',
+    'Validation errors for site: “{siteName}”' => 'Ошибки проверки для сайта: «{siteName}»',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, number} {num, plural, =1{исправление безопасности} =2{исправления безопасности} =3{исправления безопасности} =4{исправления безопасности} one{исправление безопасности} few{исправления безопасности} many{исправлений безопасности} other{исправлений безопасности}} в версии {version}',
 ];

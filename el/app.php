@@ -3929,6 +3929,11 @@ return [
     '{title} ({site})' => '{title} ({site})',
     '{total} jobs' => '{total} εργασίες',
     '{total} updates available!' => '{total} διαθέσιμες ενημερώσεις!',
+    'Affects {versions}' => 'Επηρεάζει τις εκδόσεις {versions}',
+    'Copy the password reset URL' => 'Αντιγραφή του URL επαναφοράς κωδικού',
+    'Moderate' => 'Μέτριο',
     'Run `php craft oauth/generate-keys`, or set the `CRAFT_OAUTH_PRIVATE_KEY` and `CRAFT_OAUTH_PUBLIC_KEY` environment variables to PEM-encoded keys or key file paths.' => 'Εκτελέστε `php craft oauth/generate-keys` ή ορίστε τις μεταβλητές περιβάλλοντος `CRAFT_OAUTH_PRIVATE_KEY` και `CRAFT_OAUTH_PUBLIC_KEY` σε κλειδιά με κωδικοποίηση PEM ή σε διαδρομές αρχείων κλειδιών.',
     'Try running `composer install` from your terminal to resolve.' => 'Δοκιμάστε να εκτελέσετε `composer install` από το τερματικό σας για επίλυση.',
+    'Validation errors for site: “{siteName}”' => 'Σφάλματα επικύρωσης για τον ιστότοπο: «{siteName}»',
+    '{num, number} {num, plural, =1{security fix} other{security fixes}} in {version}' => '{num, number} {num, plural, =1{διόρθωση ασφαλείας} other{διορθώσεις ασφαλείας}} στην έκδοση {version}',
 ];
